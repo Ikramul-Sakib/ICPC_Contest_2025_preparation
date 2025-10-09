@@ -32,7 +32,7 @@ using namespace std;
 #define endl "\n"
 #define sz(a) a.size()
 #define FastIO() ios_base::sync_with_stdio(0);cin.tie(0);cout.tie(0);
-void ol(){
+void sol(){
     int a,b;
     cin>>a>>b;
     if (a==b)cout<<"="<<endl;
@@ -48,7 +48,7 @@ int32_t main(){
     cin>>tc;
     while (tc--)
     {
-ol();    }
+sol();    }
     
 
     
